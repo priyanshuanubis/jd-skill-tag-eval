@@ -1,0 +1,7 @@
+category,subtype,count
+wrong_tag,company_prior_hallucination,12
+wrong_tag,nice_to_have_overtag,20
+wrong_tag,off_list_synonym,18
+wrong_tag,unlisted_soft_skill,16
+missed_required_skill,canonical_miss_from_synonym,18
+missed_required_skill,silent_omission,25
